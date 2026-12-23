@@ -2,8 +2,6 @@
 
 This repository contains my notebooks, seminar work and reflections for the IB2AD0 Data Science & Generative AI module at Warwick Business School (2026–27). It follows the full data science workflow, from data cleaning and exploratory data analysis to machine learning, deep learning and transformer models.
 
-The notebooks were completed throughout the term. In December 2026 I reorganised the repository into a clearer weekly structure and added explanations and reflections, which is why most commits are recent.
-
 **Tools used:** Python · pandas · NumPy · Matplotlib · seaborn · scikit-learn · PyTorch · Hugging Face · Google Colab · Gemini
 
 ---
